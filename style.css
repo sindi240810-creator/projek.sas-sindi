@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, "Times New Roman", serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f3eadb;
+    color: #fff4e8;
+    padding: 24px 14px;
+}
+
+.container {
+    width: 100%;
+    max-width: 760px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: #542b1b;
+    border-radius: 18px;
+    text-align: center;
+    padding: 22px 15px 18px;
+    margin-bottom: 14px;
+}
+
+.header h1 {
+    font-family: Arial, sans-serif;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.header p {
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* MENU UTAMA */
+.menu-utama {
+    background: #f8ab7e;
+    border-radius: 18px 18px 0 0;
+    padding: 20px 24px 18px;
+    text-align: center;
+}
+
+.menu-utama h2 {
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    margin-bottom: 14px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-menu a {
+    display: block;
+    background: #633d36;
+    color: #fff4e8;
+    text-decoration: none;
+    border-radius: 22px;
+    padding: 12px;
+    font-size: 18px;
+}
+
+.nav-menu a:hover {
+    background: #815044;
+}
+
+/* CONTENT */
+.content {
+    background: #59372e;
+    padding: 22px 24px 30px;
+    border-radius: 0 0 18px 18px;
+}
+
+.welcome {
+    background: #19d919;
+    color: #fff8ed;
+    border-radius: 18px;
+    text-align: center;
+    padding: 18px 12px;
+    margin: 0 10px 22px;
+}
+
+.welcome h3 {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.welcome p {
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+/* JUDUL MENU */
+.section-title {
+    text-align: center;
+    font-size: 31px;
+    margin: 20px 0 18px;
+}
+
+/* KARTU MENU */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 540px;
+    margin: 0 auto 28px;
+}
+
+.menu-card {
+    background: #e87532;
+    border-radius: 20px;
+    padding: 14px 12px;
+    text-align: center;
+    color: #fff5e9;
+    text-decoration: none;
+    display: block;
+    transition: 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    background: #e9a47d;
+}
+
+.menu-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background: #f4e8d8;
+    margin-bottom: 10px;
+}
+
+.menu-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 4px;
+}
+
+.menu-card p {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* PROFIL */
+.profile {
+    background: #e87532;
+    color: #fff5e9;
+    border-radius: 18px;
+    text-align: center;
+    padding: 22px 18px;
+    margin-top: 20px;
+}
+
+.profile h2 {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.profile p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    color: #f1d7c1;
+    font-size: 13px;
+    padding: 18px 5px 4px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .menu-utama {
+        padding: 18px 15px;
+    }
+
+    .content {
+        padding: 18px 12px 24px;
+    }
+
+    .menu-grid {
+        gap: 12px;
+    }
+
+    .menu-card {
+        padding: 9px;
+        border-radius: 14px;
+    }
+
+    .menu-card h3 {
+        font-size: 13px;
+    }
+
+    .menu-card p {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
